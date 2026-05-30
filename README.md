@@ -86,3 +86,9 @@ Para buscar chunks relevantes:
 ```powershell
 python -m src.retrieval.retriever "How many vacation days do full-time employees receive?"
 ```
+
+Para gerar uma resposta com RAG:
+
+```powershell
+python -m src.generation.rag_answer "How many vacation days do full-time employees receive?"
+```
